@@ -15,13 +15,13 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Daniel Rosero — Full-Stack Developer (Vue, FastAPI, Go)",
+  title: "Daniel Rosero — Desarrollador Full-Stack (Vue, FastAPI, Go)",
   description:
-    "Full-stack developer working with Vue, FastAPI, Python, Go, and Java — real-time systems, automated data pipelines, backend architecture.",
+    "Desarrollador full-stack que trabaja con Vue, FastAPI, Python, Go y Java — sistemas en tiempo real, pipelines de datos automatizados, arquitectura backend.",
   openGraph: {
-    title: "Daniel Rosero — Full-Stack Developer",
+    title: "Daniel Rosero — Desarrollador Full-Stack",
     description:
-      "Full-stack developer specializing in Vue, FastAPI, Python, and Go — building real-time systems and automated data pipelines for production operations platforms.",
+      "Desarrollador full-stack especializado en Vue, FastAPI, Python y Go — construyendo sistemas en tiempo real y pipelines de datos automatizados para plataformas operativas en producción.",
     type: "website",
   },
 };
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
+      lang="es"
       className={`${plexSans.variable} ${plexMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">

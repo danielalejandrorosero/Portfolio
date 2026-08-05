@@ -33,7 +33,7 @@ export function ProjectCard({
       <CardHeader className="px-6">
         {featured && (
           <p className="mb-2 font-mono text-[10px] tracking-widest text-signal uppercase">
-            Flagship
+            Destacado
           </p>
         )}
         <CardTitle

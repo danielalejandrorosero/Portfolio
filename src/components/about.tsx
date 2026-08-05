@@ -5,23 +5,23 @@ export function About() {
       className="scroll-mt-16 border-t border-rule py-16 md:scroll-mt-8"
     >
       <p className="font-mono text-xs tracking-widest text-trace uppercase">
-        Status
+        Estado
       </p>
       <h2 className="mt-3 text-2xl font-semibold tracking-tight text-paper sm:text-3xl">
-        About
+        Sobre mí
       </h2>
       <p className="mt-6 max-w-2xl text-base leading-relaxed text-paper/65">
-        Daniel is a full-stack developer working across Vue 3, FastAPI, and
-        Python, with additional backend experience in Go and Java. His work
-        centers on operational software — REST APIs, real-time features built
-        on WebSockets, and automated data pipelines that move information
-        between external systems and internal databases. He works the full
-        depth of a backend stack: MySQL and Redis for data and caching,
-        Docker Compose for deployment, and layered architectures separating
-        controllers, repositories, and models. Outside primary production
-        work, he builds smaller backend services in Go and Java to work
-        through specific patterns — JWT authentication, service discovery,
-        API gateways.
+        Daniel es desarrollador full-stack, trabaja con Vue 3, FastAPI y
+        Python, con experiencia adicional en backend con Go y Java. Su
+        trabajo se centra en software operativo — APIs REST, funcionalidades
+        en tiempo real sobre WebSockets, y pipelines de datos automatizados
+        que mueven información entre sistemas externos y bases de datos
+        internas. Domina toda la profundidad de un stack backend: MySQL y
+        Redis para datos y caché, Docker Compose para despliegue, y
+        arquitecturas en capas que separan controllers, repositories y
+        models. Fuera de su trabajo principal en producción, construye
+        servicios backend más pequeños en Go y Java para explorar patrones
+        específicos — autenticación JWT, service discovery, API gateways.
       </p>
     </section>
   );

@@ -10,10 +10,10 @@ export function Contact() {
         Uplink
       </p>
       <h2 className="mt-3 text-2xl font-semibold tracking-tight text-paper sm:text-3xl">
-        Contact
+        Contacto
       </h2>
       <p className="mt-6 max-w-xl text-base leading-relaxed text-paper/65">
-        Open to full-stack and backend roles — reach out by email.
+        Abierto a roles full-stack y backend — escríbeme por correo.
       </p>
       <p className="mt-2 font-mono text-sm text-paper/70">
         <a

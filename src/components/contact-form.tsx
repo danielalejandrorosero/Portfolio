@@ -34,7 +34,7 @@ export function ContactForm() {
           htmlFor="name"
           className="font-mono text-xs tracking-widest text-paper/70 uppercase"
         >
-          Name
+          Nombre
         </Label>
         <Input
           id="name"
@@ -50,7 +50,7 @@ export function ContactForm() {
           htmlFor="email"
           className="font-mono text-xs tracking-widest text-paper/70 uppercase"
         >
-          Email
+          Correo electrónico
         </Label>
         <Input
           id="email"
@@ -67,7 +67,7 @@ export function ContactForm() {
           htmlFor="message"
           className="font-mono text-xs tracking-widest text-paper/70 uppercase"
         >
-          Message
+          Mensaje
         </Label>
         <Textarea
           id="message"
@@ -83,7 +83,7 @@ export function ContactForm() {
         disabled={isPending}
         className="w-fit bg-signal text-ink hover:bg-signal/85"
       >
-        {isPending ? "Sending…" : "Send message"}
+        {isPending ? "Enviando…" : "Enviar mensaje"}
       </Button>
 
       <p

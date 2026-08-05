@@ -39,35 +39,41 @@ export async function submitContactForm(
   const message = String(formData.get("message") ?? "").trim();
 
   if (!name) {
-    return { success: false, message: "Please enter your name." };
+    return { success: false, message: "Por favor ingresa tu nombre." };
   }
   if (name.length > NAME_MAX_LENGTH) {
     return {
       success: false,
-      message: `Name must be ${NAME_MAX_LENGTH} characters or fewer.`,
+      message: `El nombre debe tener ${NAME_MAX_LENGTH} caracteres o menos.`,
     };
   }
 
   if (!email) {
-    return { success: false, message: "Please enter your email address." };
+    return {
+      success: false,
+      message: "Por favor ingresa tu correo electrónico.",
+    };
   }
   if (!EMAIL_REGEX.test(email)) {
-    return { success: false, message: "Please enter a valid email address." };
+    return {
+      success: false,
+      message: "Por favor ingresa un correo electrónico válido.",
+    };
   }
 
   if (!message) {
-    return { success: false, message: "Please enter a message." };
+    return { success: false, message: "Por favor ingresa un mensaje." };
   }
   if (message.length < MESSAGE_MIN_LENGTH) {
     return {
       success: false,
-      message: `Message must be at least ${MESSAGE_MIN_LENGTH} characters.`,
+      message: `El mensaje debe tener al menos ${MESSAGE_MIN_LENGTH} caracteres.`,
     };
   }
   if (message.length > MESSAGE_MAX_LENGTH) {
     return {
       success: false,
-      message: `Message must be ${MESSAGE_MAX_LENGTH} characters or fewer.`,
+      message: `El mensaje debe tener ${MESSAGE_MAX_LENGTH} caracteres o menos.`,
     };
   }
 
@@ -79,7 +85,7 @@ export async function submitContactForm(
     return {
       success: false,
       message:
-        "The contact form isn't configured yet on this deployment. Please reach out directly by email in the meantime.",
+        "El formulario de contacto aún no está configurado en este despliegue. Mientras tanto, escríbeme directamente por correo.",
     };
   }
 
@@ -94,14 +100,14 @@ export async function submitContactForm(
       from: `Portfolio Contact Form <${FROM_EMAIL}>`,
       to: OWNER_EMAIL,
       replyTo: email,
-      subject: `New contact form message from ${name}`,
-      text: `New message from the portfolio contact form.\n\nName: ${name}\nEmail: ${email}\n\nMessage:\n${message}`,
+      subject: `Nuevo mensaje del formulario de contacto de ${name}`,
+      text: `Nuevo mensaje desde el formulario de contacto del portafolio.\n\nNombre: ${name}\nCorreo: ${email}\n\nMensaje:\n${message}`,
       html: `
         <div>
-          <p>New message from the portfolio contact form.</p>
-          <p><strong>Name:</strong> ${safeName}</p>
-          <p><strong>Email:</strong> ${safeEmail}</p>
-          <p><strong>Message:</strong></p>
+          <p>Nuevo mensaje desde el formulario de contacto del portafolio.</p>
+          <p><strong>Nombre:</strong> ${safeName}</p>
+          <p><strong>Correo:</strong> ${safeEmail}</p>
+          <p><strong>Mensaje:</strong></p>
           <p>${safeMessage}</p>
         </div>
       `,
@@ -112,20 +118,20 @@ export async function submitContactForm(
       return {
         success: false,
         message:
-          "Something went wrong sending your message. Please try again in a moment.",
+          "Algo salió mal al enviar tu mensaje. Por favor intenta de nuevo en un momento.",
       };
     }
 
     return {
       success: true,
-      message: "Thanks for reaching out — I'll get back to you soon.",
+      message: "Gracias por escribir — te responderé pronto.",
     };
   } catch (err) {
     console.error("submitContactForm: unexpected error sending email", err);
     return {
       success: false,
       message:
-        "Something went wrong sending your message. Please try again in a moment.",
+        "Algo salió mal al enviar tu mensaje. Por favor intenta de nuevo en un momento.",
     };
   }
 }

@@ -10,21 +10,21 @@ export function Projects() {
         Pipeline
       </p>
       <h2 className="mt-3 text-2xl font-semibold tracking-tight text-paper sm:text-3xl">
-        Projects
+        Proyectos
       </h2>
 
       <div className="mt-8 grid max-w-5xl grid-cols-1 gap-6 md:grid-cols-2">
         <ProjectCard
           featured
-          title="Operations Management Platform — Telecommunications"
-          summary="A full-stack internal system supporting two parallel business lines — installations/migrations and field operations/maintenance — for a telecommunications company, in production. Built and maintained end to end: a Vue 3 frontend, a FastAPI backend in a layered architecture, real-time backlog updates over WebSockets, and a set of automated ETL pipelines pulling operational data from SharePoint, Tableau, Excel, Gmail, and Google Sheets into the platform."
+          title="Plataforma de Gestión Operativa — Telecomunicaciones"
+          summary="Sistema interno full-stack que soporta dos líneas de negocio paralelas — instalaciones/migraciones y operación/mantenimiento en campo — para una empresa de telecomunicaciones, en producción. Construido y mantenido de punta a punta: frontend en Vue 3, backend en FastAPI con arquitectura en capas, actualizaciones de backlog en tiempo real vía WebSockets, y un conjunto de pipelines ETL automatizados que traen datos operativos desde SharePoint, Tableau, Excel, Gmail y Google Sheets hacia la plataforma."
           bullets={[
-            "20-step ETL pipeline orchestrated via bash, with per-step locking (flock), automatic re-authentication and retry on session expiry, and Telegram notifications on start/success/failure",
-            "JWT authentication with access/refresh tokens, refresh token rotation and revocation, and a fail-closed permission system synced between frontend and backend (role + per-view permission matrix)",
-            "Real-time backlog updates over WebSockets, fanned out across workers via Redis pub/sub",
-            "Redis-backed response caching (30-minute TTL) and rate limiting",
-            "A Playwright-based scraper connecting to a persistent browser session via CDP, pulling field data every 3 minutes on a systemd timer, with Telegram alerts if the session drops",
-            "Dashboards for compliance tracking, technician productivity/billing, quality and response-time indicators, and AI-assisted analysis via an internal AI microservice",
+            "Pipeline ETL de 20 pasos orquestado en bash, con locking por paso (flock), re-autenticación y reintento automáticos cuando expira la sesión, y notificaciones por Telegram al iniciar, tener éxito o fallar",
+            "Autenticación JWT con access/refresh tokens, rotación y revocación de refresh tokens, y un sistema de permisos fail-closed sincronizado entre frontend y backend (roles + matriz de permisos por vista)",
+            "Actualizaciones de backlog en tiempo real vía WebSockets, distribuidas entre workers mediante Redis pub/sub",
+            "Caché de respuestas con Redis (TTL de 30 minutos) y rate limiting",
+            "Un scraper basado en Playwright que se conecta a una sesión de navegador persistente vía CDP, trayendo datos de campo cada 3 minutos mediante un timer de systemd, con alertas por Telegram si la sesión se cae",
+            "Dashboards de seguimiento de cumplimiento, productividad/facturación de técnicos, indicadores de calidad y tiempo de respuesta, y análisis asistido por IA mediante un microservicio interno de IA",
           ]}
           tags={[
             "VUE 3",
@@ -43,14 +43,14 @@ export function Projects() {
         />
 
         <ProjectCard
-          title="Microservices Architecture Exercise (Java)"
-          summary="A Java/Maven multi-module project exploring a microservices architecture: an API gateway, a Eureka service-discovery server, and separate inventory and product services. An architecture exercise, not a deployed system."
+          title="Ejercicio de Arquitectura de Microservicios (Java)"
+          summary="Proyecto Java/Maven multi-módulo que explora una arquitectura de microservicios: un API gateway, un servidor de service discovery con Eureka, y servicios separados de inventario y productos. Un ejercicio de arquitectura, no un sistema desplegado."
           tags={["JAVA", "MAVEN", "API GATEWAY", "EUREKA", "MICROSERVICES"]}
         />
 
         <ProjectCard
-          title="JWT Auth API (Go / Fiber)"
-          summary="A JWT-based authentication API built in Go with the Fiber framework, structured with a standard separation of config, database, handlers, middleware, models, and routing. An implementation exercise in Go authentication patterns, not a deployed service."
+          title="API de Autenticación JWT (Go / Fiber)"
+          summary="API de autenticación basada en JWT construida en Go con el framework Fiber, estructurada con la separación estándar de config, database, handlers, middleware, models y routing. Un ejercicio de implementación de patrones de autenticación en Go, no un servicio desplegado."
           tags={["GO", "FIBER", "JWT"]}
         />
       </div>

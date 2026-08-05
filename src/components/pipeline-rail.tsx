@@ -14,10 +14,10 @@ import {
 } from "@/components/ui/sheet";
 
 const SECTIONS = [
-  { id: "hero", label: "BOOT" },
-  { id: "about", label: "STATUS" },
+  { id: "hero", label: "INICIO" },
+  { id: "about", label: "ESTADO" },
   { id: "projects", label: "PIPELINE" },
-  { id: "contact", label: "UPLINK" },
+  { id: "contact", label: "CONTACTO" },
 ] as const;
 
 function useActiveSection() {
@@ -69,7 +69,7 @@ export function PipelineRail() {
     <>
       {/* Desktop / tablet rail */}
       <nav
-        aria-label="Section navigation"
+        aria-label="Navegación de secciones"
         className="fixed inset-y-0 left-0 z-40 hidden w-16 flex-col items-center justify-center gap-9 border-r border-rule bg-panel/60 backdrop-blur-sm md:flex lg:w-20"
       >
         {SECTIONS.map((section) => {
@@ -100,7 +100,7 @@ export function PipelineRail() {
       {/* Mobile top bar */}
       <div className="fixed inset-x-0 top-0 z-40 flex h-12 items-center justify-between border-b border-rule bg-ink/90 px-4 backdrop-blur-sm md:hidden">
         <span className="font-mono text-[10px] tracking-widest text-paper/60 uppercase">
-          {SECTIONS.find((s) => s.id === activeId)?.label ?? "BOOT"}
+          {SECTIONS.find((s) => s.id === activeId)?.label ?? "INICIO"}
         </span>
         <Sheet>
           <SheetTrigger
@@ -108,7 +108,7 @@ export function PipelineRail() {
               <Button
                 variant="ghost"
                 size="icon-sm"
-                aria-label="Open section navigation"
+                aria-label="Abrir navegación de secciones"
               />
             }
           >
@@ -117,11 +117,11 @@ export function PipelineRail() {
           <SheetContent side="top">
             <SheetHeader>
               <SheetTitle className="font-mono text-xs tracking-widest uppercase">
-                Navigate
+                Navegar
               </SheetTitle>
             </SheetHeader>
             <nav
-              aria-label="Section navigation"
+              aria-label="Navegación de secciones"
               className="flex flex-col gap-1 px-4 pb-4"
             >
               {SECTIONS.map((section) => {

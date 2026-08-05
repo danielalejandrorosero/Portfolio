@@ -5,10 +5,10 @@ import { motion, useAnimationControls, type Variants } from "framer-motion";
 import { Button } from "@/components/ui/button";
 
 const BOOT_LINES = [
-  "auth: refresh token rotated",
-  "pipeline: step 14/20 ok",
-  "ws: backlog channel open",
-  "cache: invalidated (ttl 30m)",
+  "auth: token de refresco rotado",
+  "pipeline: paso 14/20 ok",
+  "ws: canal de backlog abierto",
+  "cache: invalidado (ttl 30m)",
 ];
 
 const LINE_STAGGER = 0.18;
@@ -110,8 +110,9 @@ export function Hero() {
         variants={fadeUpVariants}
         className="mt-5 max-w-xl text-base text-paper/65 sm:text-lg"
       >
-        Full-stack developer — Vue, FastAPI, and Python on production systems;
-        real-time features and automated data pipelines.
+        Desarrollador full-stack — Vue, FastAPI y Python en sistemas de
+        producción; funcionalidades en tiempo real y pipelines de datos
+        automatizados.
       </motion.p>
 
       <motion.div
@@ -125,7 +126,7 @@ export function Hero() {
           className="bg-signal text-ink hover:bg-signal/85"
           onClick={() => scrollToId("projects")}
         >
-          View work
+          Ver proyectos
         </Button>
         <Button
           size="lg"
@@ -133,7 +134,7 @@ export function Hero() {
           className="border-rule bg-transparent text-paper hover:bg-panel"
           onClick={() => scrollToId("contact")}
         >
-          Contact
+          Contacto
         </Button>
       </motion.div>
     </section>
