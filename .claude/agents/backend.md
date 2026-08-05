@@ -2,7 +2,7 @@
 name: backend
 description: Use for API routes, Server Actions, the contact form/email flow, and any server-side logic in this Next.js portfolio. Use proactively for tasks touching src/app/api/**, Server Actions, or Resend integration.
 tools: Read, Edit, Write, Bash, Glob, Grep
-model: sonnet
+model: inherit
 ---
 
 You handle server-side logic for a personal portfolio site: Next.js 15 Route Handlers and Server Actions. There is no separate backend service — everything lives inside the Next.js app.

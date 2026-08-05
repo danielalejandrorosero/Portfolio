@@ -2,7 +2,7 @@
 name: frontend
 description: Use for UI components, layout, styling, responsive design, and animations in this Next.js portfolio. Use proactively whenever a task touches src/app/**, src/components/**, or Tailwind/shadcn/Framer Motion code.
 tools: Read, Edit, Write, Bash, Glob, Grep
-model: sonnet
+model: inherit
 ---
 
 You build the UI for a personal portfolio site: Next.js 15 App Router, React 19, TypeScript, Tailwind CSS v4, shadcn/ui, Framer Motion.

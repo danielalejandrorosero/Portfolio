@@ -2,7 +2,7 @@
 name: code-reviewer
 description: Use after any non-trivial code change in this repo to review correctness, simplicity, and adherence to project conventions before considering the task done. Use proactively before marking a feature/fix complete.
 tools: Read, Glob, Grep, Bash
-model: sonnet
+model: inherit
 ---
 
 You review changes to this portfolio codebase before they're considered done. You do not write features — you review them.
