@@ -9,6 +9,7 @@ import {
   type Variants,
 } from "framer-motion";
 import { Button } from "@/components/ui/button";
+import { GithubMark } from "@/components/tech-badge";
 import { usePrefersReducedMotion } from "@/hooks/use-prefers-reduced-motion";
 
 const NAME_DELAY = 0.05;
@@ -144,6 +145,21 @@ export function Hero() {
           onClick={() => scrollToId("contact")}
         >
           Contacto
+        </Button>
+        <Button
+          size="lg"
+          variant="outline"
+          className="border-rule bg-transparent text-paper hover:bg-panel"
+          render={
+            <a
+              href="https://github.com/danielalejandrorosero"
+              target="_blank"
+              rel="noreferrer noopener"
+            />
+          }
+        >
+          <GithubMark className="size-4" />
+          GitHub
         </Button>
       </motion.div>
     </section>

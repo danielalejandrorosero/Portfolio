@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { motion, useInView, type Transition } from "framer-motion";
-import { Badge } from "@/components/ui/badge";
+import { TechBadge, GithubMark } from "@/components/tech-badge";
 import { Reveal } from "@/components/reveal";
 import { usePrefersReducedMotion } from "@/hooks/use-prefers-reduced-motion";
 
@@ -41,6 +41,7 @@ export function FlagshipProject({
     <div>
       <p className="font-mono text-[10px] tracking-widest text-signal uppercase">
         Destacado
+        <span className="text-paper/40"> · código privado (cliente)</span>
       </p>
       <h3 className="mt-3 text-2xl font-bold tracking-tight text-paper sm:text-3xl md:text-4xl">
         {title}
@@ -122,13 +123,7 @@ export function FlagshipProject({
 
       <div className="mt-8 flex flex-wrap gap-2">
         {tags.map((tag) => (
-          <Badge
-            key={tag}
-            variant="outline"
-            className="rounded-sm border-rule font-mono text-[10px] tracking-wider text-paper/70 uppercase transition-all duration-200 hover:-translate-y-0.5 hover:border-trace/60 hover:text-paper"
-          >
-            {tag}
-          </Badge>
+          <TechBadge key={tag} tag={tag} />
         ))}
       </div>
     </div>
@@ -139,6 +134,7 @@ type SecondaryProjectProps = {
   title: string;
   summary: string;
   tags: string[];
+  repoUrl?: string;
   delay?: number;
 };
 
@@ -146,6 +142,7 @@ export function SecondaryProject({
   title,
   summary,
   tags,
+  repoUrl,
   delay,
 }: SecondaryProjectProps) {
   return (
@@ -159,15 +156,21 @@ export function SecondaryProject({
       <p className="mt-2 text-sm leading-relaxed text-paper/65">{summary}</p>
       <div className="mt-3 flex flex-wrap gap-2">
         {tags.map((tag) => (
-          <Badge
-            key={tag}
-            variant="outline"
-            className="rounded-sm border-rule font-mono text-[10px] tracking-wider text-paper/70 uppercase transition-all duration-200 hover:-translate-y-0.5 hover:border-trace/60 hover:text-paper"
-          >
-            {tag}
-          </Badge>
+          <TechBadge key={tag} tag={tag} />
         ))}
       </div>
+      {repoUrl && (
+        <a
+          href={repoUrl}
+          target="_blank"
+          rel="noreferrer noopener"
+          className="mt-4 inline-flex items-center gap-1.5 rounded-sm font-mono text-xs tracking-wide text-trace outline-none transition-[color,transform] duration-150 hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink active:scale-[0.96]"
+        >
+          <GithubMark className="size-3.5" />
+          Ver repositorio
+          <span aria-hidden>→</span>
+        </a>
+      )}
     </Reveal>
   );
 }
