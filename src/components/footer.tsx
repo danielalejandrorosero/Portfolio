@@ -1,0 +1,25 @@
+export function Footer() {
+  return (
+    <footer className="border-t border-rule py-8">
+      <div className="flex flex-col gap-3 font-mono text-xs text-paper/50 sm:flex-row sm:items-center sm:justify-between">
+        <p>© {new Date().getFullYear()} Daniel Alejandro Rosero Ortiz</p>
+        <div className="flex gap-5">
+          <a
+            href="https://github.com/danielalejandrorosero"
+            target="_blank"
+            rel="noreferrer noopener"
+            className="rounded-sm outline-none transition-colors hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
+          >
+            GitHub
+          </a>
+          <a
+            href="mailto:alexandernino0308@gmail.com"
+            className="rounded-sm outline-none transition-colors hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
+          >
+            alexandernino0308@gmail.com
+          </a>
+        </div>
+      </div>
+    </footer>
+  );
+}
