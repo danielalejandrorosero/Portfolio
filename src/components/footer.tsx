@@ -13,10 +13,10 @@ export function Footer() {
             GitHub
           </a>
           <a
-            href="mailto:alexandernino0308@gmail.com"
+            href="mailto:danielalejandroroseroortiz80@gmail.com"
             className="rounded-sm outline-none transition-colors hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
           >
-            alexandernino0308@gmail.com
+            danielalejandroroseroortiz80@gmail.com
           </a>
         </div>
       </div>

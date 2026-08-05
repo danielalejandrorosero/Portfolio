@@ -4,10 +4,7 @@ export function About() {
       id="about"
       className="scroll-mt-16 border-t border-rule py-16 md:scroll-mt-8"
     >
-      <p className="font-mono text-xs tracking-widest text-trace uppercase">
-        Estado
-      </p>
-      <h2 className="mt-3 text-2xl font-semibold tracking-tight text-paper sm:text-3xl">
+      <h2 className="text-3xl font-bold tracking-tight text-paper sm:text-4xl">
         Sobre mí
       </h2>
       <p className="mt-6 max-w-2xl text-base leading-relaxed text-paper/65">

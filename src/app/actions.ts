@@ -4,7 +4,7 @@ import { Resend } from "resend";
 
 export type ContactFormState = { success: boolean; message: string };
 
-const OWNER_EMAIL = "alexandernino0308@gmail.com";
+const OWNER_EMAIL = "danielalejandroroseroortiz80@gmail.com";
 // Resend requires sending "from" a verified domain. Until a custom domain is
 // verified in the Resend dashboard, `onboarding@resend.dev` is Resend's own
 // sandbox sender and works out of the box for delivering to the account

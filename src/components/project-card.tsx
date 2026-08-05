@@ -1,81 +1,102 @@
-import {
-  Card,
-  CardContent,
-  CardDescription,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { cn } from "@/lib/utils";
 
-type ProjectCardProps = {
-  title: string;
-  summary: string;
-  bullets?: string[];
-  tags: string[];
-  featured?: boolean;
+type PipelineFact = {
+  tag: string;
+  text: string;
 };
 
-export function ProjectCard({
+type FlagshipProjectProps = {
+  title: string;
+  summary: string;
+  facts: PipelineFact[];
+  tags: string[];
+};
+
+export function FlagshipProject({
   title,
   summary,
-  bullets,
+  facts,
   tags,
-  featured = false,
-}: ProjectCardProps) {
+}: FlagshipProjectProps) {
   return (
-    <Card
-      className={cn(
-        "border border-rule bg-panel py-6",
-        featured && "md:col-span-2"
-      )}
-    >
-      <CardHeader className="px-6">
-        {featured && (
-          <p className="mb-2 font-mono text-[10px] tracking-widest text-signal uppercase">
-            Destacado
-          </p>
-        )}
-        <CardTitle
-          className={cn(
-            "font-sans leading-snug text-paper",
-            featured ? "text-xl sm:text-2xl" : "text-lg"
-          )}
-        >
-          {title}
-        </CardTitle>
-        <CardDescription className="mt-2 text-paper/65">
-          {summary}
-        </CardDescription>
-      </CardHeader>
+    <div>
+      <p className="font-mono text-[10px] tracking-widest text-signal uppercase">
+        Destacado
+      </p>
+      <h3 className="mt-3 text-2xl font-bold tracking-tight text-paper sm:text-3xl md:text-4xl">
+        {title}
+      </h3>
+      <p className="mt-5 max-w-3xl text-base leading-relaxed text-paper/70 sm:text-lg">
+        {summary}
+      </p>
 
-      <CardContent className="px-6">
-        {bullets && bullets.length > 0 && (
-          <ul className="mb-6 flex flex-col gap-2.5">
-            {bullets.map((bullet) => (
-              <li
-                key={bullet}
-                className="flex gap-2.5 text-sm leading-relaxed text-paper/70"
-              >
-                <span className="mt-2 size-1 shrink-0 rounded-full bg-trace" />
-                <span>{bullet}</span>
-              </li>
-            ))}
-          </ul>
-        )}
+      <ol className="mt-9 flex max-w-2xl flex-col">
+        {facts.map((fact, index) => (
+          <li key={fact.tag} className="relative flex gap-4">
+            <div className="flex flex-col items-center">
+              <span
+                aria-hidden
+                className="mt-1.5 size-2.5 shrink-0 rounded-full border border-signal bg-signal"
+              />
+              {index < facts.length - 1 && (
+                <span aria-hidden className="w-px flex-1 bg-rule" />
+              )}
+            </div>
+            <div className="pb-7 last:pb-0">
+              <p className="font-mono text-[10px] tracking-widest text-trace uppercase">
+                {fact.tag}
+              </p>
+              <p className="mt-1.5 text-sm leading-relaxed text-paper/70">
+                {fact.text}
+              </p>
+            </div>
+          </li>
+        ))}
+      </ol>
 
-        <div className="flex flex-wrap gap-2">
-          {tags.map((tag) => (
-            <Badge
-              key={tag}
-              variant="outline"
-              className="rounded-sm border-rule font-mono text-[10px] tracking-wider text-paper/70 uppercase"
-            >
-              {tag}
-            </Badge>
-          ))}
-        </div>
-      </CardContent>
-    </Card>
+      <div className="mt-8 flex flex-wrap gap-2">
+        {tags.map((tag) => (
+          <Badge
+            key={tag}
+            variant="outline"
+            className="rounded-sm border-rule font-mono text-[10px] tracking-wider text-paper/70 uppercase"
+          >
+            {tag}
+          </Badge>
+        ))}
+      </div>
+    </div>
+  );
+}
+
+type SecondaryProjectProps = {
+  title: string;
+  summary: string;
+  tags: string[];
+};
+
+export function SecondaryProject({
+  title,
+  summary,
+  tags,
+}: SecondaryProjectProps) {
+  return (
+    <div className="py-6 sm:px-6 sm:first:pl-0 sm:last:pr-0">
+      <h3 className="text-base font-semibold text-paper sm:text-lg">
+        {title}
+      </h3>
+      <p className="mt-2 text-sm leading-relaxed text-paper/65">{summary}</p>
+      <div className="mt-3 flex flex-wrap gap-2">
+        {tags.map((tag) => (
+          <Badge
+            key={tag}
+            variant="outline"
+            className="rounded-sm border-rule font-mono text-[10px] tracking-wider text-paper/70 uppercase"
+          >
+            {tag}
+          </Badge>
+        ))}
+      </div>
+    </div>
   );
 }
