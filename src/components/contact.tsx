@@ -12,7 +12,8 @@ export function Contact() {
           Contacto
         </h2>
         <p className="mt-6 max-w-xl text-base leading-relaxed text-paper/65">
-          Abierto a roles full-stack y backend — escríbeme por correo.
+          Abierto a roles full-stack y backend — escríbeme por correo. Con
+          base en Cali, Colombia.
         </p>
         <p className="mt-2 font-mono text-sm text-paper/70">
           <a

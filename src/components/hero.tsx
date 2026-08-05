@@ -101,6 +101,16 @@ export function Hero() {
         automatizados.
       </motion.p>
 
+      <motion.p
+        initial="hidden"
+        animate="visible"
+        variants={fadeUpVariants}
+        transition={transition(TAGLINE_DELAY + 0.05)}
+        className="mt-4 font-mono text-xs tracking-widest text-paper/50 uppercase"
+      >
+        Cali, Colombia · UTC−5
+      </motion.p>
+
       {/* Telemetry rule: a hairline carrying a slow signal sweep */}
       <motion.div
         initial="hidden"

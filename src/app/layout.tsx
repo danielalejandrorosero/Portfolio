@@ -17,7 +17,7 @@ const plexMono = IBM_Plex_Mono({
 export const metadata: Metadata = {
   title: "Daniel Rosero — Desarrollador Full-Stack (Vue, FastAPI, Go)",
   description:
-    "Desarrollador full-stack que trabaja con Vue, FastAPI, Python, Go y Java — sistemas en tiempo real, pipelines de datos automatizados, arquitectura backend.",
+    "Desarrollador full-stack en Cali, Colombia — Vue, FastAPI, Python, Go y Java; sistemas en tiempo real, pipelines de datos automatizados y arquitectura backend.",
   openGraph: {
     title: "Daniel Rosero — Desarrollador Full-Stack",
     description:
