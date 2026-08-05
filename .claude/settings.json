@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "if": "Bash(git commit*)",
+            "command": "git diff --cached -- . ':(exclude).claude/settings.json' 2>/dev/null | grep -Eqi 'conectarapp\\.lat|Conectar TV|conectar-produccion-r3|amx-res-co' && echo '{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"deny\",\"permissionDecisionReason\":\"Contenido confidencial detectado (dominio o nombre real del cliente telecom) en el diff staged. Anonimiza antes de commitear.\"}}' || echo '{}'",
+            "timeout": 10,
+            "statusMessage": "Revisando confidencialidad del commit..."
+          }
+        ]
+      }
+    ]
+  }
+}
