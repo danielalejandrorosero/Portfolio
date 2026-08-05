@@ -1,4 +1,5 @@
 import { ContactForm } from "@/components/contact-form";
+import { Reveal } from "@/components/reveal";
 
 export function Contact() {
   return (
@@ -6,30 +7,32 @@ export function Contact() {
       id="contact"
       className="scroll-mt-16 border-t border-rule py-16 md:scroll-mt-8"
     >
-      <h2 className="text-3xl font-bold tracking-tight text-paper sm:text-4xl">
-        Contacto
-      </h2>
-      <p className="mt-6 max-w-xl text-base leading-relaxed text-paper/65">
-        Abierto a roles full-stack y backend — escríbeme por correo.
-      </p>
-      <p className="mt-2 font-mono text-sm text-paper/70">
-        <a
-          href="mailto:danielalejandroroseroortiz80@gmail.com"
-          className="rounded-sm underline decoration-rule underline-offset-4 outline-none transition-colors hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
-        >
-          danielalejandroroseroortiz80@gmail.com
-        </a>
-      </p>
-      <p className="mt-1 font-mono text-sm text-paper/70">
-        <a
-          href="tel:+573148671072"
-          className="rounded-sm underline decoration-rule underline-offset-4 outline-none transition-colors hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
-        >
-          +57 314 867 1072
-        </a>
-      </p>
+      <Reveal>
+        <h2 className="text-3xl font-bold tracking-tight text-paper sm:text-4xl">
+          Contacto
+        </h2>
+        <p className="mt-6 max-w-xl text-base leading-relaxed text-paper/65">
+          Abierto a roles full-stack y backend — escríbeme por correo.
+        </p>
+        <p className="mt-2 font-mono text-sm text-paper/70">
+          <a
+            href="mailto:danielalejandroroseroortiz80@gmail.com"
+            className="rounded-sm underline decoration-rule underline-offset-4 outline-none transition-colors hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
+          >
+            danielalejandroroseroortiz80@gmail.com
+          </a>
+        </p>
+        <p className="mt-1 font-mono text-sm text-paper/70">
+          <a
+            href="tel:+573148671072"
+            className="rounded-sm underline decoration-rule underline-offset-4 outline-none transition-colors hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
+          >
+            +57 314 867 1072
+          </a>
+        </p>
 
-      <ContactForm />
+        <ContactForm />
+      </Reveal>
     </section>
   );
 }

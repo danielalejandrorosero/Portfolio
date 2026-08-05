@@ -67,6 +67,7 @@ export function Projects() {
             title="API de Autenticación JWT (Go / Fiber)"
             summary="API de autenticación basada en JWT construida en Go con el framework Fiber, estructurada con la separación estándar de config, database, handlers, middleware, models y routing. Un ejercicio de implementación de patrones de autenticación en Go, no un servicio desplegado."
             tags={["GO", "FIBER", "JWT"]}
+            delay={0.08}
           />
         </div>
       </div>
