@@ -128,3 +128,27 @@
     background-color: var(--color-panel);
   }
 }
+
+@layer utilities {
+  /* Faint ops-blueprint grid, masked so it dissolves toward the edges.
+   * Scoped to the hero — texture, not wallpaper. */
+  .blueprint-grid {
+    background-image:
+      linear-gradient(
+        to right,
+        color-mix(in srgb, var(--color-rule) 60%, transparent) 1px,
+        transparent 1px
+      ),
+      linear-gradient(
+        to bottom,
+        color-mix(in srgb, var(--color-rule) 60%, transparent) 1px,
+        transparent 1px
+      );
+    background-size: 44px 44px;
+    mask-image: radial-gradient(
+      ellipse 85% 75% at 38% 42%,
+      black 25%,
+      transparent 78%
+    );
+  }
+}

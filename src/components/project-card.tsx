@@ -70,7 +70,7 @@ export function FlagshipProject({
             : { duration: 0.3, ease: "easeOut", delay: baseDelay };
 
           return (
-            <li key={fact.tag} className="relative flex gap-4">
+            <li key={fact.tag} className="group relative flex gap-4">
               <div className="flex flex-col items-center">
                 <motion.span
                   aria-hidden
@@ -81,7 +81,7 @@ export function FlagshipProject({
                     visible: { opacity: 1, scale: 1 },
                   }}
                   transition={dotTransition}
-                  className="mt-1.5 size-2.5 shrink-0 rounded-full border border-signal bg-signal"
+                  className="mt-1.5 size-2.5 shrink-0 rounded-full border border-signal bg-signal transition-shadow duration-300 group-hover:shadow-[0_0_9px_2px_rgba(232,163,61,0.45)]"
                 />
                 {index < facts.length - 1 && (
                   <motion.span
@@ -108,10 +108,10 @@ export function FlagshipProject({
                 transition={factTransition}
                 className="pb-7 last:pb-0"
               >
-                <p className="font-mono text-[10px] tracking-widest text-trace uppercase">
+                <p className="font-mono text-[10px] tracking-widest text-trace uppercase transition-colors duration-300 group-hover:text-signal">
                   {fact.tag}
                 </p>
-                <p className="mt-1.5 text-sm leading-relaxed text-paper/70">
+                <p className="mt-1.5 text-sm leading-relaxed text-paper/70 transition-colors duration-300 group-hover:text-paper/90">
                   {fact.text}
                 </p>
               </motion.div>
@@ -125,7 +125,7 @@ export function FlagshipProject({
           <Badge
             key={tag}
             variant="outline"
-            className="rounded-sm border-rule font-mono text-[10px] tracking-wider text-paper/70 uppercase"
+            className="rounded-sm border-rule font-mono text-[10px] tracking-wider text-paper/70 uppercase transition-all duration-200 hover:-translate-y-0.5 hover:border-trace/60 hover:text-paper"
           >
             {tag}
           </Badge>
@@ -162,7 +162,7 @@ export function SecondaryProject({
           <Badge
             key={tag}
             variant="outline"
-            className="rounded-sm border-rule font-mono text-[10px] tracking-wider text-paper/70 uppercase"
+            className="rounded-sm border-rule font-mono text-[10px] tracking-wider text-paper/70 uppercase transition-all duration-200 hover:-translate-y-0.5 hover:border-trace/60 hover:text-paper"
           >
             {tag}
           </Badge>
