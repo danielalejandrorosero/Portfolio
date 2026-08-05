@@ -13,6 +13,8 @@ import {
   siGo,
   siSpring,
   siGithub,
+  siApacheecharts,
+  siD3,
   type SimpleIcon,
 } from "simple-icons";
 import { Badge } from "@/components/ui/badge";
@@ -42,6 +44,8 @@ const ICONS: Record<string, SimpleIcon> = {
   MAVEN: siApachemaven,
   GO: siGo,
   EUREKA: siSpring,
+  ECHARTS: siApacheecharts,
+  D3: siD3,
 };
 
 export function TechBadge({ tag }: { tag: string }) {

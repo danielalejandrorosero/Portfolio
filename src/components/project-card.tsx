@@ -14,6 +14,7 @@ type PipelineFact = {
 type FlagshipProjectProps = {
   title: string;
   summary: string;
+  readout?: string[];
   facts: PipelineFact[];
   tags: string[];
 };
@@ -29,6 +30,7 @@ const LINE_DRAW_DURATION = 0.32;
 export function FlagshipProject({
   title,
   summary,
+  readout,
   facts,
   tags,
 }: FlagshipProjectProps) {
@@ -49,6 +51,17 @@ export function FlagshipProject({
       <p className="mt-5 max-w-3xl text-base leading-relaxed text-paper/70 sm:text-lg">
         {summary}
       </p>
+
+      {readout && readout.length > 0 && (
+        <p className="mt-5 font-mono text-xs tracking-wider text-trace uppercase">
+          {readout.map((item, i) => (
+            <span key={item}>
+              {i > 0 && <span className="text-paper/30"> · </span>}
+              {item}
+            </span>
+          ))}
+        </p>
+      )}
 
       <ol ref={listRef} className="mt-9 flex max-w-2xl flex-col">
         {facts.map((fact, index) => {

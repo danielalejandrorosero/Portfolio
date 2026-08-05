@@ -13,11 +13,21 @@ export function Projects() {
       <div className="mt-10 max-w-5xl">
         <FlagshipProject
           title="Plataforma de Gestión Operativa — Telecomunicaciones"
-          summary="Sistema interno full-stack que soporta dos líneas de negocio paralelas — instalaciones/migraciones y operación/mantenimiento en campo — para una empresa de telecomunicaciones, en producción. Construido y mantenido de punta a punta: frontend en Vue 3, backend en FastAPI con arquitectura en capas, actualizaciones de backlog en tiempo real vía WebSockets, y un conjunto de pipelines ETL automatizados que traen datos operativos desde SharePoint, Tableau, Excel, Gmail y Google Sheets hacia la plataforma."
+          summary="Sistema interno full-stack que soporta dos líneas de negocio paralelas — instalaciones/migraciones y operación/mantenimiento en campo — para una empresa de telecomunicaciones, en producción y con desarrollo activo. Construido y mantenido de punta a punta: frontend en Vue 3, backend en FastAPI con arquitectura en capas (controllers, repositories, models, core), actualizaciones de backlog en tiempo real vía WebSockets, y un conjunto de pipelines ETL automatizados que traen datos operativos desde SharePoint, Tableau, Excel, Gmail y Google Sheets hacia la plataforma."
+          readout={[
+            "20 pasos ETL",
+            "40+ vistas",
+            "100+ operaciones API",
+            "50+ tablas MySQL",
+          ]}
           facts={[
             {
               tag: "ETL",
-              text: "Pipeline ETL de 20 pasos orquestado en bash, con locking por paso (flock), re-autenticación y reintento automáticos cuando expira la sesión, y notificaciones por Telegram al iniciar, tener éxito o fallar",
+              text: "Pipeline ETL de 20 pasos orquestado en bash, con locking por paso (flock), re-autenticación y reintento automáticos cuando expira la sesión, y notificaciones por Telegram al iniciar, tener éxito o fallar — más un daemon que procesa solicitudes de actualización encoladas desde la propia interfaz",
+            },
+            {
+              tag: "INGESTA",
+              text: "Procesos persistentes que escuchan un buzón de Gmail vía IMAP IDLE: detectan los reportes adjuntos en cuanto llegan y sincronizan el backlog por orden de trabajo, conservando las observaciones de los registros vigentes",
             },
             {
               tag: "AUTH",
@@ -36,8 +46,12 @@ export function Projects() {
               text: "Un scraper basado en Playwright que se conecta a una sesión de navegador persistente vía CDP, trayendo datos de campo cada 3 minutos mediante un timer de systemd, con alertas por Telegram si la sesión se cae",
             },
             {
+              tag: "IA",
+              text: "Microservicio interno de IA (FastAPI + proveedor LLM) que genera análisis mensuales de reportes de penalizaciones, consumido por el backend en red privada sin exponer puertos al host",
+            },
+            {
               tag: "DASHBOARDS",
-              text: "Dashboards de seguimiento de cumplimiento, productividad/facturación de técnicos, indicadores de calidad y tiempo de respuesta, y análisis asistido por IA mediante un microservicio interno de IA",
+              text: "Más de 40 vistas de dashboard — cumplimiento, productividad y facturación por técnico, calidad, tiempo de respuesta, backlog y supervisión — con visualizaciones en ECharts y D3, cada una protegida por una matriz de permisos por vista",
             },
           ]}
           tags={[
@@ -53,6 +67,8 @@ export function Projects() {
             "JWT",
             "ETL",
             "PLAYWRIGHT",
+            "ECHARTS",
+            "D3",
           ]}
         />
 
