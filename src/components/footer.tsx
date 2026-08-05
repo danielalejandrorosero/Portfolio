@@ -8,13 +8,13 @@ export function Footer() {
             href="https://github.com/danielalejandrorosero"
             target="_blank"
             rel="noreferrer noopener"
-            className="rounded-sm outline-none transition-colors hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
+            className="inline-block rounded-sm outline-none transition-[color,transform] duration-150 hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink active:scale-[0.96]"
           >
             GitHub
           </a>
           <a
             href="mailto:danielalejandroroseroortiz80@gmail.com"
-            className="rounded-sm outline-none transition-colors hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink"
+            className="inline-block rounded-sm outline-none transition-[color,transform] duration-150 hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink active:scale-[0.96]"
           >
             danielalejandroroseroortiz80@gmail.com
           </a>

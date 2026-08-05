@@ -192,7 +192,7 @@ export function PipelineRail() {
                       <a
                         href={`#${section.id}`}
                         aria-current={isActive ? "true" : undefined}
-                        className="flex items-center gap-3 rounded-md px-2 py-3 outline-none focus-visible:ring-2 focus-visible:ring-signal"
+                        className="flex items-center gap-3 rounded-md px-2 py-3 outline-none transition-transform duration-150 focus-visible:ring-2 focus-visible:ring-signal active:scale-[0.97]"
                       />
                     }
                   >
