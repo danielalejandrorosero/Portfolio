@@ -35,12 +35,11 @@ export function Skills() {
           Habilidades
         </h2>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-paper/65">
-          Full-stack más allá del código: mantiene una sesión de navegador
-          persistente con debugging remoto (CDP) que sobrevive reinicios sola
-          (VNC, autostart y un temporizador de systemd encadenados), orquesta
-          stacks completos con Docker Compose condicionando el arranque a
-          healthchecks entre servicios, y configura Redis y bases de datos
-          para producción.
+          Full-stack más allá del código: mantiene automatización que se
+          recupera sola después de un reinicio, sin intervención manual,
+          orquesta stacks completos con Docker Compose condicionando el
+          arranque a healthchecks entre servicios, y configura Redis y bases
+          de datos para producción.
         </p>
 
         <div className="mt-9 flex max-w-3xl flex-col gap-6">

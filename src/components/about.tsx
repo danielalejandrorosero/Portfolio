@@ -22,10 +22,10 @@ export function About() {
           separadas (controllers, repositories, models, core), tiempo real
           sobre WebSockets con Redis pub/sub, y en Jarvis, un límite
           explícito entre lo que un LLM decide y lo que realmente se
-          ejecuta. En infraestructura, mantiene una sesión de navegador
-          persistente con debugging remoto que sobrevive reinicios sola —
-          VNC, autostart y systemd encadenados — y orquesta stacks completos
-          con Docker Compose condicionados a healthchecks.
+          ejecuta. En infraestructura, mantiene automatización que se
+          recupera sola después de un reinicio, sin intervención manual, y
+          orquesta stacks completos con Docker Compose condicionados a
+          healthchecks.
         </p>
       </Reveal>
     </section>
