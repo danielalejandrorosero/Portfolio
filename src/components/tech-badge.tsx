@@ -15,6 +15,7 @@ import {
   siGithub,
   siApacheecharts,
   siD3,
+  siSqlite,
   type SimpleIcon,
 } from "simple-icons";
 import { Badge } from "@/components/ui/badge";
@@ -46,6 +47,7 @@ const ICONS: Record<string, SimpleIcon> = {
   EUREKA: siSpring,
   ECHARTS: siApacheecharts,
   D3: siD3,
+  SQLITE: siSqlite,
 };
 
 export function TechBadge({ tag }: { tag: string }) {

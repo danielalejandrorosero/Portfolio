@@ -72,20 +72,12 @@ export function Projects() {
           ]}
         />
 
-        <div className="mt-14 grid grid-cols-1 divide-y divide-rule border-t border-rule sm:grid-cols-2 sm:divide-x sm:divide-y-0">
+        <div className="mt-14 max-w-2xl border-t border-rule">
           <SecondaryProject
-            title="Ejercicio de Arquitectura de Microservicios (Java)"
-            summary="Proyecto Java/Maven multi-módulo que explora una arquitectura de microservicios: un API gateway, un servidor de service discovery con Eureka, y servicios separados de inventario y productos. Un ejercicio de arquitectura, no un sistema desplegado."
-            tags={["JAVA", "MAVEN", "API GATEWAY", "EUREKA", "MICROSERVICES"]}
-            repoUrl="https://github.com/danielalejandrorosero/IMS_MICROSERVICES"
-          />
-
-          <SecondaryProject
-            title="API de Autenticación JWT (Go / Fiber)"
-            summary="API de autenticación basada en JWT construida en Go con el framework Fiber, estructurada con la separación estándar de config, database, handlers, middleware, models y routing. Un ejercicio de implementación de patrones de autenticación en Go, no un servicio desplegado."
-            tags={["GO", "FIBER", "JWT"]}
-            repoUrl="https://github.com/danielalejandrorosero/fiber-jwt-auth"
-            delay={0.08}
+            title="Jarvis — Asistente de Voz para Windows"
+            summary="Asistente de voz controlado por un LLM (DeepSeek) con tool-calling: el modelo decide qué acción tomar, pero una capa de seguridad separada (PolicyEngine) decide si se ejecuta, clasificando cada acción como segura, que requiere confirmación por voz, o peligrosa. 18 herramientas activas (control de apps, clima, recordatorios, integración con League of Legends), wake word propio y memoria persistente en SQLite. En desarrollo activo, 58 commits."
+            tags={["PYTHON", "SQLITE", "LLM", "TOOL-CALLING"]}
+            repoUrl="https://github.com/danielalejandrorosero/Jarvis"
           />
         </div>
       </div>
