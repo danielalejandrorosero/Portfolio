@@ -66,9 +66,6 @@ export function Hero() {
       onPointerMove={finePointer && !reduceMotion ? handlePointerMove : undefined}
       className="relative flex min-h-[calc(100svh-3rem)] scroll-mt-12 flex-col justify-center py-20 md:min-h-svh md:scroll-mt-0"
     >
-      {/* Blueprint grid texture, dissolving toward the edges */}
-      <div aria-hidden className="blueprint-grid absolute -inset-x-6 inset-y-0 -z-10 md:-inset-x-10" />
-
       {/* Cursor-following glow */}
       {finePointer && !reduceMotion && (
         <motion.div
