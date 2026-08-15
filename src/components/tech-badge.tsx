@@ -16,6 +16,11 @@ import {
   siApacheecharts,
   siD3,
   siSqlite,
+  siLinux,
+  siDebian,
+  siUbuntu,
+  siNginx,
+  siGnubash,
   type SimpleIcon,
 } from "simple-icons";
 import { Badge } from "@/components/ui/badge";
@@ -48,6 +53,11 @@ const ICONS: Record<string, SimpleIcon> = {
   ECHARTS: siApacheecharts,
   D3: siD3,
   SQLITE: siSqlite,
+  LINUX: siLinux,
+  DEBIAN: siDebian,
+  UBUNTU: siUbuntu,
+  NGINX: siNginx,
+  BASH: siGnubash,
 };
 
 export function TechBadge({ tag }: { tag: string }) {

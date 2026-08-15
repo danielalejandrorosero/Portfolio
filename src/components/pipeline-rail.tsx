@@ -18,6 +18,7 @@ import {
 const SECTIONS = [
   { id: "hero", label: "INICIO" },
   { id: "about", label: "ESTADO" },
+  { id: "skills", label: "SKILLS" },
   { id: "projects", label: "PIPELINE" },
   { id: "contact", label: "CONTACTO" },
 ] as const;
