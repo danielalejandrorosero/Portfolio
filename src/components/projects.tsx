@@ -13,7 +13,7 @@ export function Projects() {
       <div className="mt-10 max-w-5xl">
         <FlagshipProject
           title="Plataforma de Gestión Operativa — Telecomunicaciones"
-          summary="Los datos operativos de una empresa de telecomunicaciones vivían dispersos en SharePoint, Tableau, hojas de Excel y correos — sin un lugar único para ver cumplimiento, backlog o calidad en tiempo real. Este sistema centraliza esas dos líneas de negocio paralelas (instalaciones/migraciones y operación/mantenimiento en campo) en una sola plataforma, en producción y con desarrollo activo. Construido y mantenido de punta a punta: frontend en Vue 3, backend en FastAPI con arquitectura en capas (controllers, repositories, models, core), actualizaciones de backlog en tiempo real vía WebSockets, y los pipelines ETL que traen todos esos datos dispersos hacia un solo sistema."
+          summary="Los datos operativos de una empresa de telecomunicaciones vivían repartidos entre SharePoint, Tableau, hojas de Excel y correos — sin un lugar único para ver cumplimiento, backlog o calidad en tiempo real. Este sistema centraliza esas dos líneas de negocio paralelas (instalaciones/migraciones y operación/mantenimiento en campo) en una sola plataforma, en producción y con desarrollo activo. Construido y mantenido de punta a punta: frontend en Vue 3, backend en FastAPI con arquitectura en capas (controllers, repositories, models, core), actualizaciones de backlog en tiempo real vía WebSockets, y los pipelines ETL que hacen posible esa centralización."
           readout={[
             "40+ vistas",
             "100+ operaciones API",

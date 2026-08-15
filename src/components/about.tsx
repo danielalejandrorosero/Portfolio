@@ -12,22 +12,20 @@ export function About() {
         </h2>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-paper/65">
           Daniel es desarrollador full-stack, tecnólogo en Análisis y
-          Desarrollo de Software (SENA) y autodidacta a morir — el resto del
-          stack (Go, Java, arquitectura de seguridad, administración Linux)
-          lo aprendió por su cuenta, construyendo y rompiendo cosas hasta que
-          funcionan. Trabaja con Vue 3, FastAPI y Python, con experiencia
-          adicional en backend con Go (Fiber) y Java (Spring). Piensa en
-          arquitectura, no solo en código: separa
-          responsabilidades en capas (controllers, repositories, models,
-          core), diseña sistemas en tiempo real sobre WebSockets con Redis
-          pub/sub, y en proyectos como Jarvis separa explícitamente la
-          decisión de la ejecución con una capa de seguridad independiente.
-          Administra infraestructura Linux a profundidad — instalación y
-          configuración de servidores Debian/Ubuntu desde cero, despliegues
-          con Docker y Nginx, y operación de bases de datos y caché en
-          producción. Fuera de su trabajo principal, construye servicios
-          backend más pequeños en Go y Java para explorar patrones
-          específicos — autenticación JWT, service discovery, API gateways.
+          Desarrollo de Software (SENA) y autodidacta en el resto del stack
+          — arquitectura de seguridad, administración Linux, Go y Java —
+          todo aprendido construyendo y rompiendo cosas hasta que funcionan.
+          Trabaja a diario con Vue 3, FastAPI y Python, y mantiene servicios
+          backend más pequeños en Go (Fiber) y Java (Spring) para explorar
+          patrones específicos — autenticación JWT, service discovery, API
+          gateways. Piensa en arquitectura, no solo en código: capas
+          separadas (controllers, repositories, models, core), tiempo real
+          sobre WebSockets con Redis pub/sub, y en Jarvis, un límite
+          explícito entre lo que un LLM decide y lo que realmente se
+          ejecuta. En infraestructura, mantiene una sesión de navegador
+          persistente con debugging remoto que sobrevive reinicios sola —
+          VNC, autostart y systemd encadenados — y orquesta stacks completos
+          con Docker Compose condicionados a healthchecks.
         </p>
       </Reveal>
     </section>
