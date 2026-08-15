@@ -64,6 +64,8 @@ export function Projects() {
             "PLAYWRIGHT",
             "ECHARTS",
             "D3",
+            "NODE.JS",
+            "BASH",
           ]}
         />
 

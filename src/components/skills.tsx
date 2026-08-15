@@ -20,7 +20,7 @@ const CATEGORIES = [
   },
   {
     label: "Automatización",
-    items: ["PLAYWRIGHT", "ETL"],
+    items: ["PLAYWRIGHT", "ETL", "NODE.JS"],
   },
 ] as const;
 

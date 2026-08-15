@@ -21,6 +21,7 @@ import {
   siUbuntu,
   siNginx,
   siGnubash,
+  siNodedotjs,
   type SimpleIcon,
 } from "simple-icons";
 import { Badge } from "@/components/ui/badge";
@@ -58,6 +59,7 @@ const ICONS: Record<string, SimpleIcon> = {
   UBUNTU: siUbuntu,
   NGINX: siNginx,
   BASH: siGnubash,
+  "NODE.JS": siNodedotjs,
 };
 
 export function TechBadge({ tag }: { tag: string }) {
