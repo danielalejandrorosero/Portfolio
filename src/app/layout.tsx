@@ -38,6 +38,9 @@ export const metadata: Metadata = {
     description:
       "Desarrollador full-stack especializado en Vue, FastAPI, Python y Go — construyendo sistemas en tiempo real y pipelines de datos automatizados para plataformas operativas en producción.",
   },
+  verification: {
+    google: "2UIxybYpk5hcDtCABKCTtMOXYlvTrGU0I3eTIwu260s",
+  },
 };
 
 const personJsonLd = {
