@@ -5,7 +5,7 @@ description: Deep-scan the entire portfolio repo (not just staged changes) for l
 
 # Confidentiality scan
 
-The flagship project's client (a telecom company) must never appear by name or domain anywhere in this repo — see the root `CLAUDE.md` for the current rule and any other terms it lists as sensitive.
+The flagship project's client name ("Conectar TV") is cleared for public use — the user explicitly authorized it. What must never appear is the client's internal domain, private repo name, and infrastructure endpoints — see the root `CLAUDE.md` for the current authoritative list.
 
 The git hook in `.claude/settings.json` only checks the staged diff at commit time. This skill checks everything already committed, working-tree, and untracked — useful before a deploy or PR, or after the anonymization rule changes.
 

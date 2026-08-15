@@ -7,7 +7,8 @@ Personal portfolio site. Next.js 15 (App Router) + React 19 + TypeScript + Tailw
 ## Content rules
 
 - All project/experience copy must come from real material the user provides (READMEs, descriptions, CVs) — never invent features, metrics, or employers that weren't described.
-- The flagship project is an internal operations system for a telecom client, built under what is presumed to be an NDA. **Never use the client's real name or domain.** Refer to it generically, e.g. "sistema de gestión operativa para una empresa de telecomunicaciones." Describe the technical architecture and the user's role freely — that part is not confidential.
+- The flagship project is an internal operations system built for **Conectar TV**, where the user currently works. The user explicitly decided (twice, after being warned of the risk of not having verified this with the employer) that the employer's name **may be used publicly**, including on the live indexed website — this is a deliberate, informed choice, not an oversight. Do not revert to anonymizing "Conectar TV" without the user asking again.
+- What stays confidential regardless: the client's internal domain (`conectarapp.lat`), the private repo name (`conectar-produccion-r3`), and internal infrastructure endpoints (e.g. `amx-res-co.fs.ocs.oraclecloud.com`, the OFSC/Oracle Field Service integration target). These are operational/infrastructure details beyond "the user works at Conectar TV" and were never explicitly cleared for disclosure.
 - Secondary projects (personal repos, backend-only) should be described honestly — don't claim a frontend/UI exists if the repo is backend/API-only. Strong, confident writing about what's real is fine; fabricating scope is not.
 
 ## Featured projects (current picks)

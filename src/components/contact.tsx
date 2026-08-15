@@ -31,6 +31,15 @@ export function Contact() {
             +57 314 867 1072
           </a>
         </p>
+        <p className="mt-1 font-mono text-sm text-paper/70">
+          <a
+            href="/Daniel_Rosero_CV.pdf"
+            download
+            className="inline-block rounded-sm underline decoration-rule underline-offset-4 outline-none transition-[color,transform] duration-150 hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink active:scale-[0.96]"
+          >
+            Descargar CV (PDF)
+          </a>
+        </p>
 
         <ContactForm />
       </Reveal>

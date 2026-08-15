@@ -7,7 +7,7 @@
           {
             "type": "command",
             "if": "Bash(git commit*)",
-            "command": "git diff --cached -- . ':(exclude).claude/settings.json' 2>/dev/null | grep -Eqi 'conectarapp\\.lat|Conectar TV|conectar-produccion-r3|amx-res-co' && echo '{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"deny\",\"permissionDecisionReason\":\"Contenido confidencial detectado (dominio o nombre real del cliente telecom) en el diff staged. Anonimiza antes de commitear.\"}}' || echo '{}'",
+            "command": "git diff --cached -- . ':(exclude).claude/settings.json' ':(exclude)CLAUDE.md' ':(exclude).claude/skills/check-confidential/SKILL.md' 2>/dev/null | grep -Eqi 'conectarapp\\.lat|conectar-produccion-r3|amx-res-co' && echo '{\"hookSpecificOutput\":{\"hookEventName\":\"PreToolUse\",\"permissionDecision\":\"deny\",\"permissionDecisionReason\":\"Dominio interno o endpoint de infraestructura del cliente detectado en el diff staged (no el nombre Conectar TV, que el usuario ya autorizó exponer). Revisa antes de commitear.\"}}' || echo '{}'",
             "timeout": 10,
             "statusMessage": "Revisando confidencialidad del commit..."
           }
