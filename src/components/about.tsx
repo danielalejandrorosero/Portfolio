@@ -13,16 +13,17 @@ export function About() {
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-paper/65">
           Daniel es desarrollador full-stack, trabaja con Vue 3, FastAPI y
           Python, con experiencia adicional en backend con Go (Fiber) y Java
-          (Spring). Su trabajo se centra en software operativo — APIs REST,
-          funcionalidades en tiempo real sobre WebSockets, y pipelines de
-          datos automatizados que mueven información entre sistemas externos
-          y bases de datos internas. Domina toda la profundidad de un stack
-          backend: MySQL y Redis para datos y caché, Docker Compose para
-          despliegue, y arquitecturas en capas que separan controllers,
-          repositories y models. Fuera de su trabajo principal en producción,
-          construye servicios backend más pequeños en Go y Java para explorar
-          patrones específicos — autenticación JWT, service discovery, API
-          gateways.
+          (Spring). Piensa en arquitectura, no solo en código: separa
+          responsabilidades en capas (controllers, repositories, models,
+          core), diseña sistemas en tiempo real sobre WebSockets con Redis
+          pub/sub, y en proyectos como Jarvis separa explícitamente la
+          decisión de la ejecución con una capa de seguridad independiente.
+          Administra infraestructura Linux a profundidad — instalación y
+          configuración de servidores Debian/Ubuntu desde cero, despliegues
+          con Docker y Nginx, y operación de bases de datos y caché en
+          producción. Fuera de su trabajo principal, construye servicios
+          backend más pequeños en Go y Java para explorar patrones
+          específicos — autenticación JWT, service discovery, API gateways.
         </p>
       </Reveal>
     </section>
