@@ -46,7 +46,7 @@ export function Projects() {
             },
             {
               tag: "DASHBOARDS",
-              text: "Más de 40 vistas de dashboard — cumplimiento, productividad y facturación por técnico, calidad, tiempo de respuesta, backlog y supervisión — con visualizaciones en ECharts y D3, cada una protegida por una matriz de permisos por vista",
+              text: "Más de 40 vistas de dashboard — cumplimiento, productividad y facturación por técnico, calidad, tiempo de respuesta, backlog y supervisión — con visualizaciones en ECharts, cada una protegida por una matriz de permisos por vista",
             },
           ]}
           tags={[
@@ -63,7 +63,6 @@ export function Projects() {
             "ETL",
             "PLAYWRIGHT",
             "ECHARTS",
-            "D3",
             "NODE.JS",
             "BASH",
           ]}
