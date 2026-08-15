@@ -8,7 +8,7 @@ const CATEGORIES = [
   },
   {
     label: "Backend",
-    items: ["PYTHON", "FASTAPI", "GO", "JAVA"],
+    items: ["PYTHON", "FASTAPI", "GO", "JAVA", "JWT"],
   },
   {
     label: "Datos y caché",
@@ -20,7 +20,7 @@ const CATEGORIES = [
   },
   {
     label: "Automatización",
-    items: ["PLAYWRIGHT", "ETL", "JWT"],
+    items: ["PLAYWRIGHT", "ETL"],
   },
 ] as const;
 
