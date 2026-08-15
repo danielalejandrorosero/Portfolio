@@ -72,7 +72,7 @@ export function Projects() {
         <div className="mt-14 max-w-2xl border-t border-rule">
           <SecondaryProject
             title="Jarvis — Asistente de Voz para Windows"
-            summary="Un LLM con acceso de voz a tu computador es peligroso si puede ejecutar lo que decida sin que nadie lo frene. Jarvis separa esa decisión de la ejecución: el modelo (DeepSeek) elige qué acción tomar, pero una capa de seguridad independiente (PolicyEngine) decide si se ejecuta — clasificando cada una como segura, que exige confirmación por voz, o directamente prohibida. Sobre esa base: 18 herramientas activas (control de apps, clima, recordatorios, integración con League of Legends), wake word propio y memoria persistente en SQLite. En desarrollo activo — 58 commits."
+            summary="Un LLM con acceso de voz a tu computador es peligroso si puede ejecutar lo que decida sin que nadie lo frene. Jarvis separa esa decisión de la ejecución: el modelo (DeepSeek) elige qué acción tomar, pero una capa de seguridad independiente (PolicyEngine) decide si se ejecuta — clasificando cada una como segura, que exige confirmación por voz, o directamente prohibida. La clasificación de riesgo no es opcional: un tool nuevo que no declare su nivel de riesgo no compila. Sobre esa base: 18 herramientas activas (control de apps, clima, recordatorios, integración con League of Legends), wake word propio, memoria persistente en SQLite con mitigación explícita de prompt injection en lo que se reinyecta al modelo, e historial de decisiones de arquitectura documentado (ADRs). En desarrollo activo."
             tags={["PYTHON", "SQLITE", "LLM", "TOOL-CALLING"]}
             repoUrl="https://github.com/danielalejandrorosero/Jarvis"
           />
