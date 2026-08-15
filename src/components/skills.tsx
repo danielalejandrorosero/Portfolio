@@ -35,11 +35,12 @@ export function Skills() {
           Habilidades
         </h2>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-paper/65">
-          Full-stack más allá del código: instala Linux (Debian/Ubuntu) desde
-          cero por USB booteable, administra servicios con systemd
-          (temporizadores, arranque automático, persistencia entre
-          reinicios), y despliega bases de datos, caché y contenedores en
-          producción.
+          Full-stack más allá del código: mantiene una sesión de navegador
+          persistente con debugging remoto (CDP) que sobrevive reinicios sola
+          — encadenando VNC, autostart y un temporizador de systemd — orquesta
+          stacks completos con Docker Compose condicionando el arranque a
+          healthchecks entre servicios, y configura Redis y bases de datos
+          para producción.
         </p>
 
         <div className="mt-9 flex max-w-3xl flex-col gap-6">
