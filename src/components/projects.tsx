@@ -13,7 +13,7 @@ export function Projects() {
       <div className="mt-10 max-w-5xl">
         <FlagshipProject
           title="Plataforma de Gestión Operativa — Telecomunicaciones"
-          summary="Sistema interno full-stack que soporta dos líneas de negocio paralelas — instalaciones/migraciones y operación/mantenimiento en campo — para una empresa de telecomunicaciones, en producción y con desarrollo activo. Construido y mantenido de punta a punta: frontend en Vue 3, backend en FastAPI con arquitectura en capas (controllers, repositories, models, core), actualizaciones de backlog en tiempo real vía WebSockets, y un conjunto de pipelines ETL automatizados que traen datos operativos desde SharePoint, Tableau, Excel, Gmail y Google Sheets hacia la plataforma."
+          summary="Los datos operativos de una empresa de telecomunicaciones vivían dispersos en SharePoint, Tableau, hojas de Excel y correos — sin un lugar único para ver cumplimiento, backlog o calidad en tiempo real. Este sistema centraliza esas dos líneas de negocio paralelas (instalaciones/migraciones y operación/mantenimiento en campo) en una sola plataforma, en producción y con desarrollo activo. Construido y mantenido de punta a punta: frontend en Vue 3, backend en FastAPI con arquitectura en capas (controllers, repositories, models, core), actualizaciones de backlog en tiempo real vía WebSockets, y los pipelines ETL que traen todos esos datos dispersos hacia un solo sistema."
           readout={[
             "20 pasos ETL",
             "40+ vistas",
@@ -75,7 +75,7 @@ export function Projects() {
         <div className="mt-14 max-w-2xl border-t border-rule">
           <SecondaryProject
             title="Jarvis — Asistente de Voz para Windows"
-            summary="Asistente de voz controlado por un LLM (DeepSeek) con tool-calling: el modelo decide qué acción tomar, pero una capa de seguridad separada (PolicyEngine) decide si se ejecuta, clasificando cada acción como segura, que requiere confirmación por voz, o peligrosa. 18 herramientas activas (control de apps, clima, recordatorios, integración con League of Legends), wake word propio y memoria persistente en SQLite. En desarrollo activo, 58 commits."
+            summary="Un LLM con acceso de voz a tu computador es peligroso si puede ejecutar lo que decida sin que nadie lo frene. Jarvis separa esa decisión de la ejecución: el modelo (DeepSeek) elige qué acción tomar, pero una capa de seguridad independiente (PolicyEngine) decide si se ejecuta — clasificando cada una como segura, que exige confirmación por voz, o directamente prohibida. Sobre esa base: 18 herramientas activas (control de apps, clima, recordatorios, integración con League of Legends), wake word propio y memoria persistente en SQLite. En desarrollo activo — 58 commits."
             tags={["PYTHON", "SQLITE", "LLM", "TOOL-CALLING"]}
             repoUrl="https://github.com/danielalejandrorosero/Jarvis"
           />
