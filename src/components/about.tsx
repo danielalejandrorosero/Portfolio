@@ -16,7 +16,7 @@ export function About() {
           — arquitectura de seguridad, administración Linux, Go y Java —
           todo aprendido construyendo y rompiendo cosas hasta que funcionan.
           Trabaja a diario con Vue 3, FastAPI y Python, y mantiene servicios
-          backend más pequeños en Go (Fiber) y Java (Spring Boot) para
+          backend más pequeños en Go y Java (Spring Boot) para
           explorar patrones específicos — autenticación JWT, service
           discovery, API gateways. Piensa en arquitectura, no solo en
           código, y se hace cargo de la infraestructura completa detrás de
