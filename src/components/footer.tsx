@@ -13,6 +13,14 @@ export function Footer() {
             GitHub
           </a>
           <a
+            href="https://www.linkedin.com/in/daniel-alejandro-rosero-ortiz-8894163a9/"
+            target="_blank"
+            rel="noreferrer noopener"
+            className="inline-block rounded-sm outline-none transition-[color,transform] duration-150 hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink active:scale-[0.96]"
+          >
+            LinkedIn
+          </a>
+          <a
             href="mailto:danielalejandroroseroortiz80@gmail.com"
             className="inline-block rounded-sm outline-none transition-[color,transform] duration-150 hover:text-signal focus-visible:ring-2 focus-visible:ring-signal focus-visible:ring-offset-2 focus-visible:ring-offset-ink active:scale-[0.96]"
           >
