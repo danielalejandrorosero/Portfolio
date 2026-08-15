@@ -16,7 +16,7 @@ const CATEGORIES = [
   },
   {
     label: "Infraestructura y despliegue",
-    items: ["DOCKER", "LINUX", "DEBIAN", "UBUNTU", "NGINX", "BASH"],
+    items: ["DOCKER", "LINUX", "NGINX", "BASH"],
   },
   {
     label: "Automatización",
@@ -35,9 +35,11 @@ export function Skills() {
           Habilidades
         </h2>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-paper/65">
-          Full-stack más allá del código: instalación y configuración de
-          servidores Linux desde cero, despliegue de bases de datos y caché en
-          producción, y automatización operativa punta a punta.
+          Full-stack más allá del código: instala Linux (Debian/Ubuntu) desde
+          cero por USB booteable, administra servicios con systemd
+          (temporizadores, arranque automático, persistencia entre
+          reinicios), y despliega bases de datos, caché y contenedores en
+          producción.
         </p>
 
         <div className="mt-9 flex max-w-3xl flex-col gap-6">
