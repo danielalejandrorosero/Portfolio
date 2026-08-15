@@ -46,10 +46,6 @@ export function Projects() {
               text: "Un scraper basado en Playwright que se conecta a una sesión de navegador persistente vía CDP, trayendo datos de campo cada 3 minutos mediante un timer de systemd, con alertas por Telegram si la sesión se cae",
             },
             {
-              tag: "IA",
-              text: "Microservicio interno de IA (FastAPI + proveedor LLM) que genera análisis mensuales de reportes de penalizaciones, consumido por el backend en red privada sin exponer puertos al host",
-            },
-            {
               tag: "DASHBOARDS",
               text: "Más de 40 vistas de dashboard — cumplimiento, productividad y facturación por técnico, calidad, tiempo de respuesta, backlog y supervisión — con visualizaciones en ECharts y D3, cada una protegida por una matriz de permisos por vista",
             },
