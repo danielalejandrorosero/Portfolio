@@ -16,16 +16,11 @@ export function About() {
           — arquitectura de seguridad, administración Linux, Go y Java —
           todo aprendido construyendo y rompiendo cosas hasta que funcionan.
           Trabaja a diario con Vue 3, FastAPI y Python, y mantiene servicios
-          backend más pequeños en Go (Fiber) y Java (Spring) para explorar
-          patrones específicos — autenticación JWT, service discovery, API
-          gateways. Piensa en arquitectura, no solo en código: capas
-          separadas (controllers, repositories, models, core), tiempo real
-          sobre WebSockets con Redis pub/sub, y en Jarvis, un límite
-          explícito entre lo que un LLM decide y lo que realmente se
-          ejecuta. En infraestructura, mantiene automatización que se
-          recupera sola después de un reinicio, sin intervención manual, y
-          orquesta stacks completos con Docker Compose condicionados a
-          healthchecks.
+          backend más pequeños en Go (Fiber) y Java (Spring Boot) para
+          explorar patrones específicos — autenticación JWT, service
+          discovery, API gateways. Piensa en arquitectura, no solo en
+          código, y se hace cargo de la infraestructura completa detrás de
+          lo que construye.
         </p>
       </Reveal>
     </section>
