@@ -15,7 +15,6 @@ export function Projects() {
           title="Plataforma de Gestión Operativa — Telecomunicaciones"
           summary="Los datos operativos de una empresa de telecomunicaciones vivían dispersos en SharePoint, Tableau, hojas de Excel y correos — sin un lugar único para ver cumplimiento, backlog o calidad en tiempo real. Este sistema centraliza esas dos líneas de negocio paralelas (instalaciones/migraciones y operación/mantenimiento en campo) en una sola plataforma, en producción y con desarrollo activo. Construido y mantenido de punta a punta: frontend en Vue 3, backend en FastAPI con arquitectura en capas (controllers, repositories, models, core), actualizaciones de backlog en tiempo real vía WebSockets, y los pipelines ETL que traen todos esos datos dispersos hacia un solo sistema."
           readout={[
-            "20 pasos ETL",
             "40+ vistas",
             "100+ operaciones API",
             "50+ tablas MySQL",
@@ -23,7 +22,7 @@ export function Projects() {
           facts={[
             {
               tag: "ETL",
-              text: "Pipeline ETL de 20 pasos orquestado en bash, con locking por paso (flock), re-autenticación y reintento automáticos cuando expira la sesión, y notificaciones por Telegram al iniciar, tener éxito o fallar — más un daemon que procesa solicitudes de actualización encoladas desde la propia interfaz",
+              text: "Pipeline ETL orquestado en bash con locking por paso (flock), re-autenticación y reintento automáticos cuando expira la sesión, y notificaciones por Telegram al iniciar, tener éxito o fallar — más un daemon que procesa solicitudes de actualización encoladas desde la propia interfaz",
             },
             {
               tag: "INGESTA",
